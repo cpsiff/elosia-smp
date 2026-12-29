@@ -1,0 +1,23 @@
+# Operations and acceptance tests
+
+## Staging
+
+* Get the Java archive directly from [Zetry](https://www.planetminecraft.com/project/elosia-5k-survival-world-1-21-5-java-amp-bedrock-custom-caves-custom-structures-free-download/). Record revision, SHA-256 and usage terms. Keep a pristine offline copy. Inspect level.dat version, datapacks, spawn and actual region extents before loading. Never downgrade a save. Revise the pack if the download requires a newer version.
+* On a disposable copy check resources, passive spawns, villagers, trade and breeding, spawners and structure-specific mob behavior. Test Eyes from multiple directions, compare /locate structure minecraft:stronghold and follow actual throws. Fill the portal, enter the End, test dragon, gateway, islands, cities and return. Confirm fortress, blaze and bastion access. Document failures privately. Do not promise vanilla behavior until verified.
+* Verify map center (advertised spawn 2560,2560) and shoreline. The published 5120 square and surrounding ocean need inspection. Set border inside the ocean after checking portals in all dimensions, Nether travel and outer End access. Avoid cutting off structures. Reset to pristine data after tests.
+
+## Host and service
+
+Check [OVH US](https://us.ovhcloud.com/vps/) VPS-3 monthly without commitment, US East availability and latency from all three homes. Prefer 12 GB / 6 vCPU / 100 GB NVMe if near $15. Shared vCPU speed is untested. No annual contract. Obtain owner's approval before billing or EULA acceptance.
+
+Use supported Ubuntu LTS, Java 21, non-root service account, Fabric server 1.21.5 loader 0.20.1. Install only index files marked server required, checking SHA-512. No Iris or Sodium on server. Copy example properties after reviewing. Verify elosia/level.dat exists. Use systemd restart on failure, 6 GB heap initially, leave native and filesystem headroom. Restrict SSH to administrators. Allow Minecraft TCP 25565 and UDP 24454 only if voice enabled and configured on that port. No public remote console. Add Java names via console.
+
+Schedule nightly consistent backups off-host with seven daily and four weekly restore points. Include dimensions, whitelist, configs, service definitions and hashes. Stop cleanly or use a verified save and snapshot procedure. Keep disposable caches separate. Restore to isolated staging before launch. Monitor free disk, memory, restarts and tick times. Target 20 TPS with p95 below 50 ms under five separated players. Investigate sustained slow ticks before upgrading.
+
+## Terrain and client cache
+
+1. Existing Elosia chunks contain the actual custom terrain. Check for missing regions first. Do not run a generic terrain generator over this world. Use matching DH 3.5.0 on both sides. Capture generated config defaults and commit sanitized changes after testing.
+2. On staging use /help dh and autocomplete to check current syntax and radius shape. [DH reference](https://gitlab.com/distant-horizons-team/distant-horizons/-/wikis/1-user-guide/1-frequently-asked-questions/5-server-owners/Server-Owners). Enable distant generation on both sides, prefer existing chunks only if available. Pilot /dh pregen start overworld 2560 2560 16 only after confirming coordinates. Check distant terrain against the actual map and watch CPU, disk and outbound network.
+3. Increase coverage offline. A 5120 square spans 320 chunks per side, half-width 160, corner distance about 227 chunks. If circular, use overlapping bounded passes or existing-only mode to avoid generating outside the map. Verify all corners, measure cache size and restart to verify persistence.
+4. For each player use the same saved hostname, port and instance. Enable DH, start at 128 chunks, join one at a time and let terrain stream. Raise to 192 or 256 if stable. Visit representative viewpoints on staging for full coverage. Quit cleanly, reopen, compare distant landmarks and transfer volume. Confirm later builds update. Server pregen alone does not preload a client.
+5. Optional offline seed experiment only with permission to redistribute terrain. Use a fresh reference client connected to the final server identity. After clean shutdown isolate only the relevant client DH database files. Never copy a live database or assume server SQLite is interchangeable. Store privately outside Git with hash, world revision, dimension, server identity and DH version. On another clean instance join once, quit, back up its cache, replace only matching cache files, rejoin and verify persistence and updates. Revert on failure. Default to streaming until this passes. Invalidate on world replacement.

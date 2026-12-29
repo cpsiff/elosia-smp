@@ -1,0 +1,16 @@
+*.jar
+*.sqlite*
+*.db
+*.pem
+*.key
+.env*
+*.log
+logs/
+world*/
+elosia/
+backups/
+accounts.json
+servers.dat
+whitelist.json
+ops.json
+*.zip
