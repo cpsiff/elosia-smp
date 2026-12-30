@@ -1,0 +1,2 @@
+{"required":true,"package":"smp.elosia","compatibilityLevel":"JAVA_25","mixins":["Locator"],"injectors":{"defaultRequire":1}}
+

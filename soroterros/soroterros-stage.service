@@ -1,0 +1,29 @@
+[Unit]
+Description=Soroterros staging
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=/srv/soroterros/elosia/level.dat
+
+
+[Service]
+User=elosia
+Group=elosia
+WorkingDirectory=/srv/soroterros
+RuntimeDirectory=soroterros
+RuntimeDirectoryMode=0700
+ExecStartPre=/usr/bin/mkfifo -m 600 /run/soroterros/console
+ExecStart=/bin/bash -c 'exec /usr/lib/jvm/java-25-openjdk-amd64/bin/java -Xms1G -Xmx3G -XX:ActiveProcessorCount=3 -jar fabric.jar nogui --forceUpgrade <>/run/soroterros/console'
+Restart=no
+Nice=8
+CPUQuota=300%
+RestartSec=15
+TimeoutStopSec=180
+NoNewPrivileges=true
+ProtectHome=true
+PrivateTmp=true
+ProtectSystem=full
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target
+
