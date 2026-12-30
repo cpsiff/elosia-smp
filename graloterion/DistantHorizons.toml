@@ -1,4 +1,5 @@
 [server]
+levelKeyPrefix = "graloterion-chunks-v1"
 synchronizeOnLoad = true
 enableRealTimeUpdates = true
 playerBandwidthLimit = 1500
@@ -6,9 +7,11 @@ playerBandwidthLimit = 1500
 numberOfThreads = 3
 [common.worldGenerator]
 chunkGeneratorMode = "PRE_EXISTING_ONLY"
+generatorPlan = "CHUNKS_ONLY"
 generationCenterChunkX = 128
 generationCenterChunkZ = 128
 generationMaxChunkRadius = 192
 [client.advanced.autoUpdater]
 enableAutoUpdater = false
+
 
