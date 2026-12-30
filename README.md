@@ -1,6 +1,10 @@
-# Elosia SMP
+# Graloterion SMP
 
-Private Java survival for five friends in MO, WI and MI. **Live at 130.51.23.69** on the default Java port. See [live administration](LIVE.md). Start with [operations](OPERATIONS.md). Read AGENTS.md before changing anything.
+Join **130.51.23.69** from Java **26.4.1**. Import the [Graloterion pack](graloterion/Graloterion-1.0.0.mrpack) into a fresh Prism instance and use Java 25. The [deployment notes](graloterion/README.md) describe the current setup. Read [AGENTS.md](AGENTS.md) for administration.
+
+## Archived Elosia instructions
+
+Private Java survival for five friends in MO, WI and MI. The original 1.21.5 world is archived. Start with [operations](OPERATIONS.md). Read AGENTS.md before changing anything.
 
 ## Join from Windows
 
@@ -17,5 +21,6 @@ Clone the private repo with GitHub Desktop or git clone, open the clone as a Cod
 ## Pack maintenance
 
 Minecraft 1.21.5, Fabric Loader 0.20.1. The index pins exact files and hashes. Run Build-Pack.ps1 with PowerShell in a clean checkout after bumping versionId to a new filename. It refuses to overwrite an existing archive. Test on a fresh Prism instance before distribution. Do not add world files, caches or account data to the pack.
+
 
 

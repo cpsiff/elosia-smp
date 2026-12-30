@@ -1,0 +1,14 @@
+[server]
+synchronizeOnLoad = true
+enableRealTimeUpdates = true
+playerBandwidthLimit = 1500
+[common.multiThreading]
+numberOfThreads = 3
+[common.worldGenerator]
+chunkGeneratorMode = "PRE_EXISTING_ONLY"
+generationCenterChunkX = 128
+generationCenterChunkZ = 128
+generationMaxChunkRadius = 192
+[client.advanced.autoUpdater]
+enableAutoUpdater = false
+

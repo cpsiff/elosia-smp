@@ -1,0 +1,118 @@
+{
+  "files": [
+    {
+      "path": "mods/DistantHorizons-3.5.0-26.4.1-fabric-neoforge.jar",
+      "fileSize": 29832332,
+      "downloads": [
+        "https://cdn.modrinth.com/data/uCdwusMi/versions/uKIztHql/DistantHorizons-3.5.0-26.4.1-fabric-neoforge.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "hashes": {
+        "sha1": "0a19a29760b2bef21fb5eeab5a3b69f6692e2ef9",
+        "sha512": "fe151143d55f54774a913a6cbd767de0c15cf520a4f2204041c68f856cd2a147fe65a4e9155f1b56865811eba1ef0707b6883ae89a8550076e77ef38de865586"
+      }
+    },
+    {
+      "path": "mods/fabric-api-0.170.1+26.4.1.jar",
+      "fileSize": 1846734,
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/fabric-api-0.170.1%2B26.4.1.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "hashes": {
+        "sha512": "376b56e67cd1fba6d07580b5fe905e7a8ae9b624aa19ea5014cee05e077c72153f50a03b6c23dc8f3f28069c86418260149201a787eb21a7aed4c07852d0f5f4",
+        "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312"
+      }
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "fileSize": 72677,
+      "downloads": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "hashes": {
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+      }
+    },
+    {
+      "path": "mods/iris-fabric-1.12.5+mc26.4.1.jar",
+      "fileSize": 3358877,
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/nBF8yX1c/iris-fabric-1.12.5%2Bmc26.4.1.jar"
+      ],
+      "env": {
+        "server": "unsupported",
+        "client": "required"
+      },
+      "hashes": {
+        "sha512": "3b5e22f800751527dc4aec523b63cee8f227de561f191b639a82fc82439a53e3a6bfc3be9388c811511076c61744489e3c9d273c5c954f4ee3c70c81d5c0e0a2",
+        "sha1": "add77f9aecc9426eb8ed566d90115a2b88c672fa"
+      }
+    },
+    {
+      "path": "mods/lithium-fabric-0.27.1+mc26.4.jar",
+      "fileSize": 926695,
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "hashes": {
+        "sha1": "990e22075068ae96cbf3c2f4400fd8e1fc893f64",
+        "sha512": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a"
+      }
+    },
+    {
+      "path": "mods/voicechat-fabric-2.6.28+26.4.1.jar",
+      "fileSize": 5691089,
+      "downloads": [
+        "https://cdn.modrinth.com/data/9eGKb6K1/versions/yAnufIxa/voicechat-fabric-2.6.28%2B26.4.1.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "hashes": {
+        "sha512": "9abed9c7875b636b2d5876b2dd858037364cf55c85f1ef937e23596f582c0aa19f8f8cbe76923b594d52ce447547d79886846451ac4fc3e21ac450389d3ca1ac",
+        "sha1": "5cd12670eb83a6996b352f65e3cb26a3a63cd48c"
+      }
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.4+mc26.4.jar",
+      "fileSize": 2228088,
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar"
+      ],
+      "env": {
+        "server": "unsupported",
+        "client": "required"
+      },
+      "hashes": {
+        "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
+        "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463"
+      }
+    }
+  ],
+  "formatVersion": 1,
+  "versionId": "1.0.0",
+  "name": "Graloterion SMP",
+  "dependencies": {
+    "fabric-loader": "0.20.1",
+    "minecraft": "26.4.1"
+  },
+  "game": "minecraft"
+}
+
