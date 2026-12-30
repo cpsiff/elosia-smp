@@ -104,10 +104,145 @@
         "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
         "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463"
       }
+    },
+    {
+      "fileSize": 180431,
+      "hashes": {
+        "sha512": "385a0142faf58f37a8c821ce3166a524ec21e6b86fc59cda02a142cab9b7f54206dddc59082f9524329727d56f5374f7b2c96eedd14099e642b525a53cec8212",
+        "sha1": "0f3e7702a2300d5e1a62b1d7af318fe6f3c32a06"
+      },
+      "path": "mods/appleskin-fabric-mc26.4-3.0.10.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/isur8gjV/appleskin-fabric-mc26.4-3.0.10.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      }
+    },
+    {
+      "fileSize": 1870326,
+      "hashes": {
+        "sha512": "94c21d81908bfdf4303e1a6df1e2ecff624d92a4f429cee535c5bf132a7c51c5b4318ac535468d84adbf5605630ff517afa18d000d393528bdd007f4cc0b0ab1",
+        "sha1": "e20e3a81a4de40140916037fd7747960771d1b90"
+      },
+      "path": "mods/collective-26.4.1-9.11.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/e0M1UDsY/versions/qz77gxbs/collective-26.4.1-9.11.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "unsupported"
+      }
+    },
+    {
+      "fileSize": 68123,
+      "hashes": {
+        "sha1": "7547a55ee34b5af7b852d88d71e75aad06f3a4d8",
+        "sha512": "fa3db260e0af7c4921d407daa904c1ddb97393e2f2ae8af4e3be1109a566f824e44f21a83c6cdc1efee8660fe50a0739e3f970ed323fd935fceb4a3811118ce8"
+      },
+      "path": "mods/doubledoors-26.4.1-7.7.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/JrvR9OHr/versions/Fz9V4iti/doubledoors-26.4.1-7.7.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "unsupported"
+      }
+    },
+    {
+      "fileSize": 608186,
+      "hashes": {
+        "sha1": "f69c01b13ce4cdc1d128e1fbbeaa21cf86ea5bf3",
+        "sha512": "3c64776b1caa38a82c56cc45005419c2b4583f6c3b40dc9d556719b98c68cdead0fe67797f279fccb87bb0a8fe4570ab06266e11459af705b57504559d5087fe"
+      },
+      "path": "mods/forgeconfigapiport-v26.4.4-mc26.4.x+fabric.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/ohNO6lps/versions/m3XFVcWH/forgeconfigapiport-v26.4.4-mc26.4.x%2Bfabric.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      }
+    },
+    {
+      "fileSize": 75034,
+      "hashes": {
+        "sha512": "477d3fe9589d2fee884d52fb074ec4371792f96fbf0441a044afe1dbfe1379f8504f48bcd85bc5add62042819b5a7fe63c8a7b86ab786abdadbdee6b13dac3d9",
+        "sha1": "aea277ce9295e7ad93cc6430625113fd2eac0039"
+      },
+      "path": "mods/MouseTweaks-fabric-mc26.4-2.32.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/aC3cM3Vq/versions/pzdze2tj/MouseTweaks-fabric-mc26.4-2.32.jar"
+      ],
+      "env": {
+        "server": "unsupported",
+        "client": "required"
+      }
+    },
+    {
+      "fileSize": 1080764,
+      "hashes": {
+        "sha1": "6786835fcffdc694ad0f37f74c823aa80c93061c",
+        "sha512": "b63d18b71168508b8fc9f1113230ad99a37bf456e6f0699a476582d6b398412198dfe967c44a37cb844146501b55e1714c94bbe1f28baea4343be0e181d3c42a"
+      },
+      "path": "mods/puzzleslib-v26.4.6-mc26.4.x+fabric.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/l7g01Nk8/puzzleslib-v26.4.6-mc26.4.x%2Bfabric.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      }
+    },
+    {
+      "fileSize": 420817,
+      "hashes": {
+        "sha512": "f7000e279b6dbf216693f5438079b257802ba7cc034c9951ea4021f1b8e3d6995507b186616ed9ca7d556c6b567ec308957ca49c61106efc4cd2235f9f742c5e",
+        "sha1": "8222b4d1284fc0c381040991a6715fb70b8d6f34"
+      },
+      "path": "mods/shulkerboxtooltip-fabric-5.4.4+26.4.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar"
+      ],
+      "env": {
+        "server": "unsupported",
+        "client": "required"
+      }
+    },
+    {
+      "fileSize": 68870,
+      "hashes": {
+        "sha1": "c1aa57bbb5288079750df781e36e67bd4a1b5800",
+        "sha512": "7cfdc397063b5eeb31fa4e974e88fbe7e1b4db5d275901d72a6504570c8787369dad866c7634aecf6e250ec8b9fa5e339ff9eea142b3b332a1ebaafc6009dd3f"
+      },
+      "path": "mods/visualworkbench-v26.4.1-mc26.4.x+fabric.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/kfqD1JRw/versions/I2DHyzWt/visualworkbench-v26.4.1-mc26.4.x%2Bfabric.jar"
+      ],
+      "env": {
+        "server": "required",
+        "client": "required"
+      }
+    },
+    {
+      "fileSize": 1479621,
+      "hashes": {
+        "sha1": "dbfbf9ca28a9781edc015453199c0b75d066ba29",
+        "sha512": "b1962ad227bedc3249bd0cf536f5b22f020a80eb8af15a7e2ed81a98842484723d93a78aab115a9d3933a01e683bcf7896e30f8a4e9b0a898228e08b2de32378"
+      },
+      "path": "mods/xaeroworldmap-fabric-26.4-1.47.5.jar",
+      "downloads": [
+        "https://cdn.modrinth.com/data/NcUtCpym/versions/b2k8JmOb/xaeroworldmap-fabric-26.4-1.47.5.jar"
+      ],
+      "env": {
+        "server": "unsupported",
+        "client": "required"
+      }
     }
   ],
   "formatVersion": 1,
-  "versionId": "1.0.0",
+  "versionId": "1.1.0",
   "name": "Graloterion SMP",
   "dependencies": {
     "fabric-loader": "0.20.1",
@@ -115,4 +250,3 @@
   },
   "game": "minecraft"
 }
-
