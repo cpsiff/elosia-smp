@@ -1,0 +1,8 @@
+[Unit]
+Description=Elosia world backup
+After=elosia.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/elosia-backup
+TimeoutStartSec=300
+ExecStopPost=/bin/bash -c 'if test -p /run/elosia/console; then timeout 4 bash -c "echo save-on > /run/elosia/console"; fi'

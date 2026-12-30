@@ -1,0 +1,26 @@
+[Unit]
+Description=Elosia SMP
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=/srv/elosia/elosia/level.dat
+ConditionPathExists=/srv/elosia/config/elosia-portals.txt
+
+[Service]
+User=elosia
+Group=elosia
+WorkingDirectory=/srv/elosia
+RuntimeDirectory=elosia
+RuntimeDirectoryMode=0700
+ExecStartPre=/usr/bin/mkfifo -m 600 /run/elosia/console
+ExecStart=/bin/bash -c 'exec /usr/bin/java -Xms1G -Xmx5G -XX:ActiveProcessorCount=6 -jar fabric.jar nogui <>/run/elosia/console'
+Restart=on-failure
+RestartSec=15
+TimeoutStopSec=180
+NoNewPrivileges=true
+ProtectHome=true
+PrivateTmp=true
+ProtectSystem=full
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

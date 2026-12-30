@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily Elosia backup
+[Timer]
+OnCalendar=*-*-* 10:15:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target

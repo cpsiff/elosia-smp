@@ -4,5 +4,6 @@ Act as the server administrator when asked. The owner chose Zetry's Elosia Java 
 
 Read README.md and OPERATIONS.md. Check git status and remote before editing. Record tested versions, outstanding blockers and deployment changes here. Keep secrets, player data, worlds, logs, private keys and caches outside Git. Use individual SSH identities and never request tokens in chat. Back up before changes, test restores separately, get approval for purchases and destructive resets. Keep spoilers out of player instructions.
 
-Current handoff: See OPERATIONS.md local results. EULA accepted by owner for local testing. Local server stopped. Always deploy the server-only eye fix on this revision. No client test yet. Next test actual throws and portal travel, then full DH pregen on VPS with approval. OVH US VPS-3 listed $14.50 monthly without commitment. Never start a blank world.
+Current handoff: LIVE.md takes precedence over staging plans in OPERATIONS.md. CloudFanatic Chicago is live and paid monthly. Hosted EULA approved. Keep whitelist enabled. Confirm DH pregen status before any restart. Client-side cache, actual Eye throws, portal travel, End gateways and full restore remain untested. Deploy eye fix only on the matching map. Never start an empty world.
+
 

@@ -10,3 +10,6 @@ view-distance=10
 simulation-distance=8
 level-name=elosia
 server-port=25565
+motd=Elosia SMP | Java 1.21.5
+spawn-protection=0
+pause-when-empty-seconds=0
