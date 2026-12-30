@@ -13,3 +13,9 @@ The live DH server uses CHUNKS_ONLY with PRE_EXISTING_ONLY. The initial default 
 
 Xaero's World Map opens as a full-screen map. There is no minimap in this pack. Client additions also include Mouse Tweaks, AppleSkin, and ShulkerBoxTooltip. Visual Workbench requires the updated pack on both sides. Double Doors and Collective run on the server. The pack manifest pins the mod files and hashes, with the platform requirements for each side. One-player sleep uses the vanilla percentage rule. Send the mrpack from this folder to the players.
 
+
+## Rail transport
+
+The server runs Express Carts 1.5.2+26.4.1. The Fabric jar is available at https://modrinth.com/mod/express-carts/version/8ZxrsLls. Install on the server only. Its persisted maxMinecartSpeed is 32.0, set through config expresscarts maxMinecartSpeed set 32. A regular minecart or chest minecart plus a redstone torch crafts the express equivalent. Standard carts retain vanilla behavior. The global minecart experiment stays disabled.
+
+Install rail-recipes as elosia/datapacks/graloterion-rail-recipes. It preserves ingredients and doubles recipe output to 32 ordinary rails and 12 powered rails. Detector and activator rails are unchanged. Verified startup, enabled packs, and persisted speed. Ride and recipe-book checks still need a client.
