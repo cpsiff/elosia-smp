@@ -11,3 +11,5 @@ Current handoff: LIVE.md takes precedence over staging plans in OPERATIONS.md. C
 ## Current production
 
 Graloterion SMP is live on 26.4.1 using Java 25. Read graloterion/README.md first. The former Elosia world and its complete runtime are preserved at /srv/elosia-before-graloterion. Admin.ps1, server ports, whitelist and backup timer still apply. Five portal frame and locator tests, resource rescan, a DH pilot and a public status handshake passed. Full 192-chunk DH pre-generation launched on production. First backup passed after normalizing shell script line endings on the VPS. Actual gameplay and client cache streaming still need testing.
+
+Production now runs Soroterros on the same address and client pack. See soroterros/README.md. Graloterion and its LOD database are preserved at /srv/graloterion-saved.
