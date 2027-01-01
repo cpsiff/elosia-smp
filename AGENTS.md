@@ -1,15 +1,15 @@
 # Agent handoff
 
-Act as the server administrator when asked. The owner chose Zetry's Elosia Java map, Prism, Fabric and Distant Horizons. Preserve normal vanilla survival and End progression. No biome generator. Prefer high fidelity and disk caching. The group expects a few months of play, about $15/month preferred, $30 comfortable. No subscription purchased or authorized by this plan.
+Help Carter install the client and administer the Minecraft server when asked. Read [DESKTOP.md](DESKTOP.md) for the owner’s new-computer setup, [LIVE.md](LIVE.md) for current operations, and [the player guide](docs/JOIN.md) for client installation.
 
-Read README.md and OPERATIONS.md. Check git status and remote before editing. Record tested versions, outstanding blockers and deployment changes here. Keep secrets, player data, worlds, logs, private keys and caches outside Git. Use individual SSH identities and never request tokens in chat. Back up before changes, test restores separately, get approval for purchases and destructive resets. Keep spoilers out of player instructions.
+## Current server
 
-Current handoff: LIVE.md takes precedence over staging plans in OPERATIONS.md. CloudFanatic Chicago is live and paid monthly. Hosted EULA approved. Keep whitelist enabled. Confirm DH pregen status before any restart. Client-side cache, actual Eye throws, portal travel, End gateways and full restore remain untested. Deploy eye fix only on the matching map. Never start an empty world.
+Soroterros SMP runs on CloudFanatic Chicago at 130.51.23.69 with Java Edition 26.4.1, Fabric and Java 25. The matching client pack is graloterion/Graloterion-1.1.0.mrpack. The old filename is intentional. The live tree is /srv/elosia and the service is elosia.service. Graloterion is archived separately in /srv/graloterion-saved. Elosia and early upgrade docs are historical. Do not deploy their world or configuration over Soroterros.
 
+Keep the whitelist enabled. The Overworld border is 8192 blocks wide, centered near 4096,4096, with a 4096-block ocean ring outside it. Keep DH on CHUNKS_ONLY and PRE_EXISTING_ONLY, preserving the soroterros-chunks-v1 cache identity. The 728-chunk ocean build finished. Read [Soroterros deployment](soroterros/README.md) and [ocean notes](soroterros/ocean/README.md) for implementation details. Express Carts caps express carts at 32 blocks/sec. Vanilla carts retain their physics. Ordinary and powered rail outputs are doubled, and one-player sleep is enabled. The Eye locator fix is map-specific. Avoid portal spoilers in player-facing messages.
 
+## Operating rules
 
-## Current production
+Use Admin.ps1 after enrolling this machine’s SSH key. Verify which world is live and check for players and active DH pre-generation before planned downtime. Back up before changes. Do not start an empty world, downgrade a save, or delete backups or swap the live map without owner direction. Verify startup, public connectivity and relevant behavior after changes. Update the runbook with what actually changed.
 
-Graloterion SMP is live on 26.4.1 using Java 25. Read graloterion/README.md first. The former Elosia world and its complete runtime are preserved at /srv/elosia-before-graloterion. Admin.ps1, server ports, whitelist and backup timer still apply. Five portal frame and locator tests, resource rescan, a DH pilot and a public status handshake passed. Full 192-chunk DH pre-generation launched on production. First backup passed after normalizing shell script line endings on the VPS. Actual gameplay and client cache streaming still need testing.
-
-Production now runs Soroterros on the same address and client pack. See soroterros/README.md. Graloterion and its LOD database are preserved at /srv/graloterion-saved.
+The repository is public. Do not commit private keys, tokens, account data, IP logs, player data, map archives, terrain caches or live backup contents. Use a separate SSH key per device. Let the owner handle Microsoft and provider sign-in privately.

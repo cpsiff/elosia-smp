@@ -1,30 +1,19 @@
-# Chicago host
+# Live server operations
 
-CloudFanatic Chicago Cloud Gen 2, Ubuntu 24.04, monthly USD 18, 8 Xeon Platinum 8160 vCPUs, 8 GB memory, 200 GB storage. Owner controls billing. Connect to 130.51.23.69 on default Java TCP 25565. Simple Voice Chat uses UDP 24454. Keep the hostname identical across sessions to encourage cache reuse.
+Soroterros SMP is on CloudFanatic Chicago, Ubuntu 24.04, with Java Edition 26.4.1, Fabric, Java 25 and a 5 GB heap. The owner manages billing. Players join 130.51.23.69 on the default Java TCP port 25565. Voice uses UDP 24454. Player setup is in [docs/JOIN.md](docs/JOIN.md). A new admin computer needs its own SSH key. Follow [DESKTOP.md](DESKTOP.md).
 
-## Admin access
+## Routine administration
 
-On the laptop run ./Admin.ps1 for service status and ./Admin.ps1 'list' for a console command. Use ./Admin.ps1 'whitelist add PlayerName' only for owner-approved accounts. No RCON. For Linux operations connect with the same identity and host checks as the script. The systemd unit runs Java as elosia. Use systemctl restart elosia for restarts, journalctl -u elosia for startup failures and /srv/elosia/logs/latest.log for game logs.
+From the repo, run ./Admin.ps1 for status or ./Admin.ps1 'list' for a read-only console check. Pass -Key for a different device. Run node status.mjs to verify the public Minecraft handshake without SSH. Use whitelist add only for owner-approved Java usernames. Do not publish the whitelist or game logs.
 
-Each computer needs a separate SSH key. On desktop generate a fresh Ed25519 key under a private user directory. Have the owner add only its public half via the existing laptop session or provider console to root's authorized_keys. Never commit private keys. Pin the ED25519 host key to a file beside the identity with suffix .hosts after checking its fingerprint against the provider console. The laptop initially used SSH trust on first use for the IP shown in the authenticated panel. Its observed host fingerprint was SHA256:nh2/rDvP24Ml257EwxVx7XnAgW2UM1a1BOvpIELeCa4. Pass -Key with the desktop identity path. Use an SSH agent for passphrase-protected keys.
+Production uses /srv/elosia, /run/elosia/console and elosia.service. The Minecraft process runs as elosia. Check systemctl status elosia, journalctl -u elosia and /srv/elosia/logs/latest.log for startup and runtime issues. Before a restart, check for active players and run dh pregen status.
 
-## Production files
+## Terrain and rollback
 
-Live files reside in /srv/elosia. Keep the pristine archive outside the service directory. Use /etc/systemd/system/elosia.service and the matching deploy files. Admin commands go through /run/elosia/console. Keep access limited to the service account and root. To update always back up, stage the upgrade on a copy first, stop the service before changing map files and recheck the three portal targets. Do not sync player identities into Git.
+The live world is Soroterros, with the authored 8192-block square and a 4096-block ocean ring. DH uses CHUNKS_ONLY, PRE_EXISTING_ONLY, the soroterros-chunks-v1 key and a 728-chunk generation radius. The full ocean LOD build finished. The normal per-player transfer cap is 1500 KB/s. For an authorized temporary increase use dh config common.playerBandwidthLimit VALUE and schedule a reset to the previous value. No restart is needed.
 
-## Launch record
+The older Graloterion world, runtime and LOD cache are saved at /srv/graloterion-saved. Its service unit is /root/elosia-graloterion.service. Keep world data, server configuration and DH keys together for any switch. See [Soroterros deployment](soroterros/README.md) and [ocean notes](soroterros/ocean/README.md). Keep the purchased map ZIP private.
 
-Hosted EULA accepted by the owner. Production is enabled at boot. Java 21, 5 GB heap, three DH workers. Border width 6144 centered at 2560 2560 includes a 512-block buffer beyond the nominal square on every side. Vanilla border effects in other dimensions need in-game verification, particularly End gateway destinations. Do not shrink further. The nearest End city and Nether fortress were found by the live locator. No player traversal has been tested. The command below was started with PRE_EXISTING_ONLY. It does not automatically resume after a restart. Check status before restarting and check coverage afterwards.
+## Backups
 
-    ./Admin.ps1 'dh pregen status'
-    ./Admin.ps1 'dh pregen start minecraft:overworld 2560 2560 272'
-    ./Admin.ps1 'tick query'
-    node status.mjs
-
-The initial radius covers the square corners. Keep clients on the same IP, test sightlines near the border and check cache reuse on reconnect. Server LOD data is not bundled with the pack. Server bandwidth limit is 1500 KB/s per player. The base map references a missing Axiom data pack. Startup succeeded without the editor mod.
-
-## Recovery
-
-Daily backup timer at 10:15 UTC. Check systemctl list-timers elosia-backup.timer and journalctl -u elosia-backup.service. Run systemctl start elosia-backup.service to make an extra copy. Backup script uses save-off, save-all flush and save-on. Check that autosave was re-enabled in latest.log. Timestamped directories in /var/backups/elosia contain live data, excluding regenerable DH databases. Seven-day local retention. CloudFanatic backups were selected at order time. Provider restore and independent recurring off-site backups remain unverified.
-
-Test a restore in a separate directory as an unprivileged user with a loopback-only server and different Minecraft and voice ports. Preserve the production folder, verify the restored level, player data, whitelist and mod hashes. Only replace a stopped live instance with explicit owner approval.
+The elosia-backup.timer runs daily at 10:15 UTC. To run one manually use systemctl start elosia-backup.service. Confirm Result=success and verify the newest timestamped directory under /var/backups/elosia contains elosia/level.dat. Check that automatic saving resumed in the game log. Local copies exclude DH SQLite caches and are retained for seven days. A restore should first be tested in an isolated directory and loopback-only instance. An independent off-site restore has yet to be verified.
