@@ -31,20 +31,26 @@ The screenshots show Prism Launcher 12.0.0 on Windows. The labels are the same o
 
 ![Prism first-run sign-in screen with the Add Microsoft account button](images/02-account.jpg)
 
-## 3. Import the modpack
+## 3. Import the modpack using its link
 
-1. **[Download Graloterion-1.1.0.mrpack](https://raw.githubusercontent.com/cpsiff/elosia-smp/main/graloterion/Graloterion-1.1.0.mrpack).** Save the file to **Downloads**. Keep the **.mrpack** extension and leave it as a single file.
-2. In Prism, click **Add Instance** in the upper-left corner.
+1. In Prism, click **Add Instance** in the upper-left corner.
 
    ![Prism's main window with Add Instance in the upper-left corner](images/03-add-instance.jpg)
 
-3. In **New Instance**, click **Import** in the left sidebar. Click **Browse** to the right of the file field.
+2. In **New Instance**, click **Import** in the left sidebar. Paste the URL below into **Local file or link to a direct download**, the field immediately to the left of **Browse**.
 
-   ![Prism New Instance dialog with Import selected and Browse on the right](images/04-import.jpg)
+   ```text
+   https://raw.githubusercontent.com/cpsiff/elosia-smp/main/graloterion/Graloterion-1.1.0.mrpack
+   ```
 
-4. Select **Downloads → Graloterion-1.1.0.mrpack** and click **Open**.
-5. You can name the instance **Soroterros SMP** in the **Name** box. Click **OK** at the bottom.
-6. Wait for Prism to finish downloading the mods and return to the main window. Select the new tile and click **Launch** on the right, or double-click the tile. The first launch needs time to download the game, Fabric, and Java.
+   ![Prism New Instance dialog with Import selected and the direct-download field beside Browse](images/04-import.jpg)
+
+3. You can name the instance **Soroterros SMP** in the **Name** box. Click **OK**. Prism fetches the pack and downloads its mods directly.
+4. When the new tile appears, select it and click **Launch** on the right, or double-click it. The first launch can take a few minutes.
+
+If Prism can’t fetch the link, [download the same .mrpack in your browser](https://raw.githubusercontent.com/cpsiff/elosia-smp/main/graloterion/Graloterion-1.1.0.mrpack). Leave the file intact. Back in **Add Instance → Import**, click **Browse**, choose the file in **Downloads**, then click **Open → OK**.
+
+The pack does not include anyone’s keybinds or controls. A new instance starts with default controls and a 12-chunk vanilla render distance. Customize your keys in Minecraft under **Options → Controls → Key Binds**.
 
 ## 4. If Prism asks for Java
 
@@ -80,5 +86,6 @@ If the game feels sluggish, open **Options**, click the **Distant Horizons** but
 | **Java version error** | Follow step 4 and make sure the instance is using **Java 25**. |
 | **Cannot connect** | Check the address is exactly **130.51.23.69**. If it still fails, send Carter the exact error or a screenshot. |
 | **Distant terrain is patchy** | Wait for the LODs to stream. If it stays incomplete, tell Carter where you were standing and what you saw. |
+
 
 
