@@ -74,7 +74,7 @@ The pack does not include anyone’s keybinds or controls. A new instance starts
 
 Nearby terrain should show up first. Distant mountains and ocean fill in as your client downloads and renders the LODs. Standing somewhere with a wide view for a few minutes helps. The cache stays in this Prism instance for later sessions.
 
-If the game feels sluggish, open **Options**, click the **Distant Horizons** button beside the FOV control, and start with **128 chunks** of DH render distance. You can raise it later. Press **M** in game for the full-screen world map.
+If the game feels sluggish, open **Options**, click the **Distant Horizons** button beside the FOV control, and start with **128 chunks** of DH render distance. You can raise it later. The full-screen map defaults to **M**, which can also trigger Simple Voice Chat. If that happens, open **Options → Controls → Key Binds**, find **Xaero's World Map → Open World Map**, and assign an unused key. You can also move **Simple Voice Chat → Mute Microphone** to another key and keep **M** for the map.
 
 ## If you get stuck
 
@@ -86,6 +86,3 @@ If the game feels sluggish, open **Options**, click the **Distant Horizons** but
 | **Java version error** | Follow step 4 and make sure the instance is using **Java 25**. |
 | **Cannot connect** | Check the address is exactly **130.51.23.69**. If it still fails, send Carter the exact error or a screenshot. |
 | **Distant terrain is patchy** | Wait for the LODs to stream. If it stays incomplete, tell Carter where you were standing and what you saw. |
-
-
-
