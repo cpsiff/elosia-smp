@@ -1,6 +1,8 @@
 # Soroterros SMP
 
-Join **130.51.23.69** from Java **26.4.1**. Import the [Graloterion pack](graloterion/Graloterion-1.0.0.mrpack) into a fresh Prism instance and use Java 25. The [deployment notes](graloterion/README.md) describe the current setup. See the [Soroterros deployment notes](soroterros/README.md) for the live world and Graloterion rollback.
+**New player? [Follow the illustrated install and join guide](docs/JOIN.md).** [Optional agent setup](docs/SETUP-AGENT.md).
+
+Join **130.51.23.69** from Java **26.4.1**. Import the [Graloterion pack](graloterion/Graloterion-1.1.0.mrpack) into a fresh Prism instance and use Java 25. The [deployment notes](graloterion/README.md) describe the current setup. See the [Soroterros deployment notes](soroterros/README.md) for the live world and Graloterion rollback.
 
 ## Archived Elosia instructions
 
@@ -21,6 +23,8 @@ Clone the private repo with GitHub Desktop or git clone, open the clone as a Cod
 ## Pack maintenance
 
 Minecraft 1.21.5, Fabric Loader 0.20.1. The index pins exact files and hashes. Run Build-Pack.ps1 with PowerShell in a clean checkout after bumping versionId to a new filename. It refuses to overwrite an existing archive. Test on a fresh Prism instance before distribution. Do not add world files, caches or account data to the pack.
+
+
 
 
 
