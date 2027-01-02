@@ -8,6 +8,10 @@ From the repo, run ./Admin.ps1 for status or ./Admin.ps1 'list' for a read-only 
 
 Production uses /srv/elosia, /run/elosia/console and elosia.service. The Minecraft process runs as elosia. Check systemctl status elosia, journalctl -u elosia and /srv/elosia/logs/latest.log for startup and runtime issues. Before a restart, check for active players and run dh pregen status.
 
+## Vanilla chunk distances
+
+The desired server view-distance is 16 chunks, with simulation-distance kept at 8. The change from 10 was staged with an idle restart. Confirm the active start time after a restart. Clients must set their own vanilla Render Distance to at least 16 to see the full server view. The existing pack starts at 12. Check tick times with players online and tune if sustained lag appears.
+
 ## Terrain and rollback
 
 The live world is Soroterros, with the authored 8192-block square and a 4096-block ocean ring. DH uses CHUNKS_ONLY, PRE_EXISTING_ONLY, the soroterros-chunks-v1 key and a 728-chunk generation radius. The full ocean LOD build finished. The normal per-player transfer cap is 1500 KB/s. For an authorized temporary increase use dh config common.playerBandwidthLimit VALUE and schedule a reset to the previous value. No restart is needed.
