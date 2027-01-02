@@ -10,7 +10,7 @@ Production uses /srv/elosia, /run/elosia/console and elosia.service. The Minecra
 
 ## Vanilla chunk distances
 
-The server is configured for a 16-chunk view distance and a 10-chunk simulation distance. The owner directed an immediate restart to apply both settings, superseding the previous idle restart. Clients must set their own vanilla Render Distance to at least 16 to see the full server view. The existing pack starts at 12. Check tick times with players online and tune if sustained lag appears.
+The server is configured for a 16-chunk view distance and an 8-chunk simulation distance. With view 16 and simulation 10, a four-player sample averaged 71.3 ms per tick with a 50 ms target and the main server thread was at about 100% of one CPU. Simulation was returned to 8. Compare under similar player count and activity before changing view distance. Clients must set their own vanilla Render Distance to at least 16 to see the full server view. The existing pack starts at 12. Check tick times with players online and tune if sustained lag appears.
 
 ## Terrain and rollback
 
